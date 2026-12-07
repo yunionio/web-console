@@ -7,6 +7,7 @@ import WS from '@views/ws'
 import Spice from '@views/spice'
 import WMKS from '@views/wmks'
 import Rdp from '@views/rdp'
+import PiKvm from '@views/pikvm'
 import Error from '@views/error'
 
 Vue.use(Router)
@@ -67,6 +68,14 @@ export const constantRouterMap = [
       title: 'RDP'
     },
     component: Rdp
+  },
+  {
+    path: '/pikvm',
+    name: 'pikvm',
+    meta: {
+      title: 'PiKVM'
+    },
+    component: PiKvm
   },
   {
     path: '/error',
